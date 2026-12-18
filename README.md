@@ -44,6 +44,14 @@ NO_RATE           4   (one forwarder has no air rate card in the sample)
 
 `sample_exceptions.csv` is that output.
 
+## Browser page
+
+```
+python3 -m invoice_check.web
+```
+
+Open http://localhost:8000. Click "Run on sample data", or pick your own three CSV files. The page shows how many lines were flagged per issue (click a box to filter), the exception table, and a button to download the list as CSV. It runs only on your computer; files are not uploaded anywhere.
+
 ## Input files
 
 - `rate_cards.csv`: forwarder, origin, destination, mode, unit, rate_per_kg, min_charge, currency, valid_from, valid_to

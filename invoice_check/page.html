@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Freight invoice check</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;max-width:1000px;margin:32px auto;padding:0 16px;color:#1c2733}
+h1{font-size:22px;margin:0 0 4px} p.sub{color:#5b6773;margin:0 0 20px}
+.box{border:1px solid #d5dbe1;border-radius:8px;padding:16px;margin-bottom:16px}
+label{display:block;margin:6px 0;font-weight:600} input[type=file]{margin-left:8px;font-weight:400}
+button{background:#1f4e79;color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:14px;cursor:pointer;margin-right:8px}
+button.alt{background:#fff;color:#1f4e79;border:1px solid #1f4e79}
+#msg{margin:8px 0;color:#b00020} .cards{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.card{border:1px solid #d5dbe1;border-radius:8px;padding:8px 12px;cursor:pointer} .card b{font-size:18px;display:block}
+.card.on{border-color:#1f4e79;background:#eaf2fa}
+table{border-collapse:collapse;width:100%;font-size:13px} th,td{border-bottom:1px solid #e5e9ed;padding:6px 8px;text-align:left}
+th{background:#f4f6f8} td.n{text-align:right;font-variant-numeric:tabular-nums} .code{font-family:ui-monospace,monospace;font-size:12px}
+.hint{color:#5b6773;font-size:13px}
+</style></head><body>
+<h1>Freight invoice check</h1>
+<p class="sub">Compares forwarder invoices with rate cards and shipments and lists the lines a person should look at. Nothing is paid or changed. Sample data is invented.</p>
+<div class="box">
+  <button id="sample">Run on sample data</button> <span class="hint">or choose your own three CSV files:</span>
+  <label>Rate cards <input type="file" id="f_cards" accept=".csv"></label>
+  <label>Shipments <input type="file" id="f_ships" accept=".csv"></label>
+  <label>Invoices <input type="file" id="f_invs" accept=".csv"></label>
+  <button id="go" class="alt">Check my files</button>
+  <div id="msg"></div>
+</div>
+<div id="out" hidden>
+  <div id="sum"></div><div class="cards" id="cards"></div>
+  <button id="dl" class="alt">Download exception list (CSV)</button>
+  <table><thead><tr><th>Invoice</th><th>Line</th><th>Shipment</th><th>Issue</th><th>Detail</th><th class="n">Invoiced</th><th class="n">Expected</th><th class="n">Difference</th></tr></thead><tbody id="rows"></tbody></table>
+</div>
+<script>
+let last=null, filter=null;
+const $=id=>document.getElementById(id);
+const read=f=>new Promise((ok,no)=>{if(!f)return no("Choose all three files first.");const r=new FileReader();r.onload=()=>ok(r.result);r.readAsText(f)});
+async function show(res){ if(res.error){$("msg").textContent=res.error;return} $("msg").textContent=""; last=res; filter=null; render() }
+function render(){
+  const f=last.findings, by={}; f.forEach(x=>by[x.issue]=(by[x.issue]||0)+1);
+  $("out").hidden=false;
+  $("sum").innerHTML=`<b>${last.lines}</b> invoice lines checked, <b>${f.length}</b> flagged`;
+  $("cards").innerHTML=Object.keys(by).map(k=>`<div class="card ${filter===k?'on':''}" data-k="${k}" title="${last.issues[k]}"><b>${by[k]}</b><span class="code">${k}</span></div>`).join("");
+  document.querySelectorAll(".card").forEach(c=>c.onclick=()=>{filter=filter===c.dataset.k?null:c.dataset.k;render()});
+  $("rows").innerHTML=f.filter(x=>!filter||x.issue===filter).map(x=>`<tr><td>${x.invoice_id}</td><td>${x.line}</td><td>${x.shipment_id}</td><td class="code">${x.issue}</td><td>${x.detail}</td><td class="n">${x.invoiced}</td><td class="n">${x.expected}</td><td class="n">${x.difference}</td></tr>`).join("");
+}
+$("sample").onclick=async()=>show(await (await fetch("/sample")).json());
+$("go").onclick=async()=>{try{
+  const body={rate_cards:await read($("f_cards").files[0]),shipments:await read($("f_ships").files[0]),invoices:await read($("f_invs").files[0])};
+  show(await (await fetch("/check",{method:"POST",body:JSON.stringify(body)})).json());
+}catch(e){$("msg").textContent=String(e)}};
+$("dl").onclick=()=>{const h=["invoice_id","line","shipment_id","issue","detail","invoiced","expected","difference"];
+  const q=v=>`"${String(v).replace(/"/g,'""')}"`;
+  const csv=[h.join(",")].concat(last.findings.map(x=>h.map(k=>q(x[k])).join(","))).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="exceptions.csv";a.click()};
+</script></body></html>
