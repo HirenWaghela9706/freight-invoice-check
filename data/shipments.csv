@@ -1,0 +1,61 @@
+shipment_id,forwarder,origin,destination,mode,chargeable_kg,ship_date
+SH-1001,Nordfracht,Frankfurt,Amsterdam,air,546,2026-11-06
+SH-1002,Rheinlogistik,Shanghai,Hamburg,sea,446,2026-10-15
+SH-1003,Nordfracht,Frankfurt,Amsterdam,air,1130,2026-10-19
+SH-1004,Baltic Cargo,Hamburg,Gdansk,road,1004,2026-11-06
+SH-1005,Baltic Cargo,Frankfurt,Amsterdam,air,1520,2026-10-07
+SH-1006,Rheinlogistik,Frankfurt,Amsterdam,air,1579,2026-10-24
+SH-1007,Nordfracht,Frankfurt,Amsterdam,air,554,2026-11-06
+SH-1008,Nordfracht,Frankfurt,Amsterdam,air,1727,2026-11-01
+SH-1009,Rheinlogistik,Frankfurt,Amsterdam,air,3542,2026-11-19
+SH-1010,Baltic Cargo,Shanghai,Hamburg,sea,3752,2026-10-24
+SH-1011,Baltic Cargo,Hamburg,Gdansk,road,1512,2026-11-14
+SH-1012,Nordfracht,Hamburg,Amsterdam,road,2499,2026-11-03
+SH-1013,Baltic Cargo,Rotterdam,Berlin,road,3716,2026-10-19
+SH-1014,Rheinlogistik,Hamburg,Amsterdam,road,1007,2026-11-02
+SH-1015,Baltic Cargo,Hamburg,Gdansk,road,2842,2026-10-10
+SH-1016,Baltic Cargo,Shanghai,Hamburg,sea,361,2026-11-12
+SH-1017,Nordfracht,Frankfurt,Amsterdam,air,2610,2026-10-22
+SH-1018,Rheinlogistik,Rotterdam,Berlin,road,4108,2026-11-07
+SH-1019,Baltic Cargo,Hamburg,Amsterdam,road,806,2026-11-30
+SH-1020,Baltic Cargo,Shanghai,Hamburg,sea,572,2026-10-04
+SH-1021,Rheinlogistik,Rotterdam,Berlin,road,3690,2026-10-19
+SH-1022,Rheinlogistik,Shanghai,Hamburg,sea,2882,2026-10-02
+SH-1023,Baltic Cargo,Rotterdam,Berlin,road,1416,2026-11-09
+SH-1024,Nordfracht,Shanghai,Hamburg,sea,522,2026-10-14
+SH-1025,Baltic Cargo,Hamburg,Gdansk,road,2068,2026-10-26
+SH-1026,Baltic Cargo,Shanghai,Hamburg,sea,700,2026-10-11
+SH-1027,Baltic Cargo,Shanghai,Hamburg,sea,2316,2026-11-26
+SH-1028,Nordfracht,Shanghai,Hamburg,sea,2320,2026-11-15
+SH-1029,Baltic Cargo,Rotterdam,Berlin,road,3156,2026-10-15
+SH-1030,Nordfracht,Hamburg,Amsterdam,road,1483,2026-10-10
+SH-1031,Nordfracht,Hamburg,Gdansk,road,138,2026-11-01
+SH-1032,Rheinlogistik,Hamburg,Gdansk,road,2192,2026-10-19
+SH-1033,Nordfracht,Hamburg,Gdansk,road,3472,2026-11-04
+SH-1034,Baltic Cargo,Frankfurt,Amsterdam,air,2650,2026-11-30
+SH-1035,Nordfracht,Frankfurt,Amsterdam,air,482,2026-10-30
+SH-1036,Rheinlogistik,Frankfurt,Amsterdam,air,3254,2026-10-26
+SH-1037,Baltic Cargo,Shanghai,Hamburg,sea,888,2026-10-31
+SH-1038,Rheinlogistik,Shanghai,Hamburg,sea,549,2026-10-13
+SH-1039,Nordfracht,Hamburg,Gdansk,road,3649,2026-10-11
+SH-1040,Nordfracht,Rotterdam,Berlin,road,470,2026-10-07
+SH-1041,Nordfracht,Frankfurt,Amsterdam,air,1279,2026-11-04
+SH-1042,Nordfracht,Rotterdam,Berlin,road,248,2026-10-05
+SH-1043,Nordfracht,Frankfurt,Amsterdam,air,3122,2026-10-10
+SH-1044,Rheinlogistik,Rotterdam,Berlin,road,2885,2026-11-08
+SH-1045,Baltic Cargo,Shanghai,Hamburg,sea,1046,2026-10-08
+SH-1046,Baltic Cargo,Shanghai,Hamburg,sea,3975,2026-10-31
+SH-1047,Baltic Cargo,Hamburg,Amsterdam,road,1220,2026-10-07
+SH-1048,Rheinlogistik,Rotterdam,Berlin,road,2208,2026-10-31
+SH-1049,Rheinlogistik,Hamburg,Gdansk,road,229,2026-10-14
+SH-1050,Rheinlogistik,Rotterdam,Berlin,road,1240,2026-11-14
+SH-1051,Rheinlogistik,Hamburg,Amsterdam,road,2481,2026-11-11
+SH-1052,Nordfracht,Rotterdam,Berlin,road,3044,2026-11-28
+SH-1053,Nordfracht,Rotterdam,Berlin,road,1865,2026-11-04
+SH-1054,Rheinlogistik,Frankfurt,Amsterdam,air,2740,2026-11-10
+SH-1055,Nordfracht,Frankfurt,Amsterdam,air,1638,2026-11-21
+SH-1056,Nordfracht,Shanghai,Hamburg,sea,1897,2026-10-13
+SH-1057,Rheinlogistik,Shanghai,Hamburg,sea,2952,2026-11-16
+SH-1058,Nordfracht,Hamburg,Amsterdam,road,2328,2026-10-31
+SH-1059,Baltic Cargo,Hamburg,Gdansk,road,2860,2026-10-29
+SH-1060,Rheinlogistik,Rotterdam,Berlin,road,3027,2026-10-06

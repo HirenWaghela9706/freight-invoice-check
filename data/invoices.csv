@@ -1,0 +1,67 @@
+invoice_id,forwarder,shipment_id,charge_type,amount,currency,invoice_date
+INV-NOR-201,Nordfracht,SH-1001,freight,1355.17,USD,2026-11-20
+INV-RHE-202,Rheinlogistik,SH-1002,freight,250,EUR,2026-10-29
+INV-NOR-203,Nordfracht,SH-1003,freight,2804.66,EUR,2026-11-02
+INV-BAL-204,Nordfracht,SH-1004,freight,165.66,EUR,2026-11-20
+INV-BAL-205,Baltic Cargo,SH-1005,freight,3678.4,EUR,2026-10-21
+INV-RHE-206,Rheinlogistik,SH-1006,freight,315.8,EUR,2026-11-07
+INV-NOR-207,Nordfracht,SH-1007,freight,1375.03,EUR,2026-11-20
+INV-NOR-208,Nordfracht,SH-1008,freight,4877.58,EUR,2026-11-15
+INV-RHE-209,Rheinlogistik,SH-1009,freight,708.4,EUR,2026-12-03
+INV-BAL-210,Baltic Cargo,SH-1010,freight,307.66,EUR,2026-11-07
+INV-BAL-211,Baltic Cargo,SH-1011,freight,249.48,EUR,2026-11-28
+INV-NOR-212,Nordfracht,SH-1012,freight,442.32,EUR,2026-11-17
+INV-BAL-213,Baltic Cargo,SH-1013,freight,687.46,EUR,2026-11-02
+INV-RHE-214,Rheinlogistik,SH-1014,freight,166.16,EUR,2026-11-16
+INV-BAL-215,Baltic Cargo,SH-1015,freight,540.78,EUR,2026-10-24
+INV-BAL-216,Baltic Cargo,SH-1016,freight,250,EUR,2026-11-26
+INV-NOR-217,Nordfracht,SH-1017,freight,7258.81,EUR,2026-11-05
+INV-RHE-218,Rheinlogistik,SH-1018,freight,743.55,EUR,2026-11-21
+INV-BAL-219,Baltic Cargo,SH-1019,freight,143.47,EUR,2026-12-14
+INV-BAL-220,Baltic Cargo,SH-1020,freight,250,EUR,2026-10-18
+INV-RHE-221,Rheinlogistik,SH-1021,freight,667.89,EUR,2026-11-02
+INV-RHE-222,Rheinlogistik,SH-1022,freight,288.2,EUR,2026-10-16
+INV-BAL-223,Baltic Cargo,SH-1023,freight,261.96,EUR,2026-11-23
+INV-NOR-224,Nordfracht,SH-1024,freight,250,EUR,2026-10-28
+INV-BAL-225,Baltic Cargo,SH-1025,freight,341.22,EUR,2026-11-09
+INV-BAL-226,Baltic Cargo,SH-1026,freight,250,EUR,2026-10-25
+INV-BAL-227,Baltic Cargo,SH-1027,freight,250,EUR,2026-12-10
+INV-NOR-228,Nordfracht,SH-1028,freight,250,EUR,2026-11-29
+INV-BAL-229,Baltic Cargo,SH-1029,freight,583.86,EUR,2026-10-29
+INV-NOR-230,Nordfracht,SH-1030,freight,262.49,EUR,2026-10-24
+INV-NOR-231,Nordfracht,SH-1031,freight,90,EUR,2026-11-15
+INV-RHE-232,Rheinlogistik,SH-1032,freight,363.87,EUR,2026-11-02
+INV-NOR-233,Nordfracht,SH-1033,freight,703.09,EUR,2026-11-18
+INV-BAL-234,Baltic Cargo,SH-1034,freight,6413.0,EUR,2026-12-14
+INV-NOR-235,Nordfracht,SH-1035,freight,1196.32,EUR,2026-11-13
+INV-RHE-236,Rheinlogistik,SH-1036,freight,650.8,EUR,2026-11-09
+INV-BAL-237,Baltic Cargo,SH-1037,freight,250,EUR,2026-11-14
+INV-RHE-238,Rheinlogistik,SH-1038,freight,250,USD,2026-10-27
+INV-NOR-239,Nordfracht,SH-1039,freight,616.68,EUR,2026-10-25
+INV-NOR-240,Nordfracht,SH-1040,freight,90,EUR,2026-10-21
+INV-NOR-241,Nordfracht,SH-1041,freight,3174.48,EUR,2026-11-18
+INV-NOR-242,Nordfracht,SH-1042,freight,90,EUR,2026-10-19
+INV-NOR-243,Nordfracht,SH-1043,freight,7748.8,EUR,2026-10-24
+INV-RHE-244,Rheinlogistik,SH-1044,freight,522.18,EUR,2026-11-22
+INV-BAL-245,Baltic Cargo,SH-1045,freight,250,EUR,2026-10-22
+INV-BAL-246,Baltic Cargo,SH-1046,freight,325.95,EUR,2026-11-14
+INV-BAL-247,Baltic Cargo,SH-1047,freight,217.16,EUR,2026-10-21
+INV-RHE-248,Rheinlogistik,SH-1048,freight,399.65,EUR,2026-11-14
+INV-RHE-249,Rheinlogistik,SH-1049,freight,90,EUR,2026-10-28
+INV-RHE-250,Rheinlogistik,SH-1050,freight,224.44,EUR,2026-11-28
+INV-RHE-251,Rheinlogistik,SH-1051,freight,409.37,EUR,2026-11-25
+INV-NOR-252,Nordfracht,SH-1052,freight,581.4,EUR,2026-12-12
+INV-NOR-253,Nordfracht,SH-1053,freight,356.22,EUR,2026-11-18
+INV-RHE-254,Rheinlogistik,SH-1054,freight,548.0,EUR,2026-11-24
+INV-NOR-255,Nordfracht,SH-1055,freight,4065.52,EUR,2026-12-05
+INV-NOR-256,Nordfracht,SH-1056,freight,250,EUR,2026-10-27
+INV-RHE-257,Rheinlogistik,SH-1057,freight,295.2,EUR,2026-11-30
+INV-NOR-258,Nordfracht,SH-1058,freight,412.06,EUR,2026-11-14
+INV-BAL-259,Baltic Cargo,SH-1059,freight,471.9,EUR,2026-11-12
+INV-RHE-260,Rheinlogistik,SH-1060,freight,547.89,EUR,2026-10-20
+INV-RHE-251-B,Rheinlogistik,SH-1051,freight,409.37,EUR,2026-11-25
+INV-BAL-229-B,Baltic Cargo,SH-1029,freight,583.86,EUR,2026-10-29
+INV-NOR-253-S,Nordfracht,SH-1053,fuel surcharge,24.94,EUR,2026-11-18
+INV-BAL-210-S,Baltic Cargo,SH-1010,peak season,21.54,EUR,2026-11-07
+INV-NOR-255-S,Nordfracht,SH-1055,handling,284.59,EUR,2026-12-05
+INV-NOR-999,Nordfracht,SH-9999,freight,412.5,EUR,2026-12-01

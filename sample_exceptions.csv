@@ -1,0 +1,18 @@
+invoice_id,line,shipment_id,issue,detail,invoiced,expected,difference
+INV-NOR-201,2,SH-1001,CURRENCY,"billed USD, card EUR",1355.17,0,
+INV-BAL-204,5,SH-1004,WRONG_FORWARDER,"booked with Baltic Cargo, billed by Nordfracht",165.66,0,
+INV-RHE-206,7,SH-1006,NO_RATE,Frankfurt-Amsterdam air on 2026-10-24,315.80,0,
+INV-NOR-208,9,SH-1008,RATE_MISMATCH,1727 kg x 2.482 (min 180),4877.58,4286.41,591.17
+INV-RHE-209,10,SH-1009,NO_RATE,Frankfurt-Amsterdam air on 2026-11-19,708.40,0,
+INV-BAL-215,16,SH-1015,RATE_MISMATCH,2842 kg x 0.165 (min 90),540.78,468.93,71.85
+INV-NOR-217,18,SH-1017,RATE_MISMATCH,2610 kg x 2.482 (min 180),7258.81,6478.02,780.79
+INV-NOR-233,34,SH-1033,RATE_MISMATCH,3472 kg x 0.169 (min 90),703.09,586.77,116.32
+INV-RHE-236,37,SH-1036,NO_RATE,Frankfurt-Amsterdam air on 2026-10-26,650.80,0,
+INV-RHE-238,39,SH-1038,CURRENCY,"billed USD, card EUR",250.00,0,
+INV-RHE-254,55,SH-1054,NO_RATE,Frankfurt-Amsterdam air on 2026-11-10,548.00,0,
+INV-RHE-251-B,62,SH-1051,DUPLICATE,freight already billed for this shipment,409.37,0,
+INV-BAL-229-B,63,SH-1029,DUPLICATE,freight already billed for this shipment,583.86,0,
+INV-NOR-253-S,64,SH-1053,UNKNOWN_CHARGE,fuel surcharge,24.94,0,
+INV-BAL-210-S,65,SH-1010,UNKNOWN_CHARGE,peak season,21.54,0,
+INV-NOR-255-S,66,SH-1055,UNKNOWN_CHARGE,handling,284.59,0,
+INV-NOR-999,67,SH-9999,NO_SHIPMENT,shipment id not in shipments.csv,412.50,0,

@@ -1,0 +1,15 @@
+forwarder,origin,destination,mode,unit,rate_per_kg,min_charge,currency,valid_from,valid_to
+Nordfracht,Hamburg,Amsterdam,road,kg,0.177,90,EUR,2026-01-01,2026-12-31
+Nordfracht,Hamburg,Gdansk,road,kg,0.169,90,EUR,2026-01-01,2026-12-31
+Nordfracht,Rotterdam,Berlin,road,kg,0.191,90,EUR,2026-01-01,2026-12-31
+Nordfracht,Shanghai,Hamburg,sea,kg,0.083,250,EUR,2026-01-01,2026-12-31
+Nordfracht,Frankfurt,Amsterdam,air,kg,2.482,180,EUR,2026-01-01,2026-12-31
+Baltic Cargo,Hamburg,Amsterdam,road,kg,0.178,90,EUR,2026-01-01,2026-12-31
+Baltic Cargo,Hamburg,Gdansk,road,kg,0.165,90,EUR,2026-01-01,2026-12-31
+Baltic Cargo,Rotterdam,Berlin,road,kg,0.185,90,EUR,2026-01-01,2026-12-31
+Baltic Cargo,Shanghai,Hamburg,sea,kg,0.082,250,EUR,2026-01-01,2026-12-31
+Baltic Cargo,Frankfurt,Amsterdam,air,kg,2.42,180,EUR,2026-01-01,2026-12-31
+Rheinlogistik,Hamburg,Amsterdam,road,kg,0.165,90,EUR,2026-01-01,2026-12-31
+Rheinlogistik,Hamburg,Gdansk,road,kg,0.166,90,EUR,2026-01-01,2026-12-31
+Rheinlogistik,Rotterdam,Berlin,road,kg,0.181,90,EUR,2026-01-01,2026-12-31
+Rheinlogistik,Shanghai,Hamburg,sea,kg,0.1,250,EUR,2026-01-01,2026-12-31
